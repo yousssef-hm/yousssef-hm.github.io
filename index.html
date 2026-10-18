@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Youssef HMAMA — Fullstack developer and UI/UX designer based in Oujda, Morocco. Portfolio of projects and designs." />
   <title>Youssef HMAMA — Portfolio</title>
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="Portfo-Icon.png">
@@ -29,7 +30,12 @@
   <!-- NAV -->
   <nav>
     <a href="#home" class="logo">Y<span>.</span>HMAMA</a>
-    <ul class="nav-links">
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+      <i class="fas fa-bars"></i>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
       <li><a href="#home">Home</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#projects">Projects</a></li>
@@ -53,8 +59,8 @@
           I'm a <span class="typed-text" id="typed"></span><span class="cursor-blink"></span>
         </p>
         <p class="hero-desc">
-          Graduate with a DUT in Computer Engineering from EST Oujda. Passionate about web &amp; mobile development,
-          I'm looking to contribute to innovative projects and collaborate with talented professionals.
+          Graduate with a DUT in Computer Engineering and a Bachelor's degree in Digital Media Development, both from EST Oujda.
+          Passionate about web &amp; mobile development, I'm looking to contribute to innovative projects and collaborate with talented professionals.
         </p>
 
         <div class="hero-socials">
@@ -93,14 +99,14 @@
 
     <div class="about-grid">
       <div class="about-text reveal">
-        <p>My name is Youssef HMAMA, a graduate with a DUT in Computer Engineering from the Ecole Superieure de Technologie d'Oujda. Currently pursuing a Bachelor's degree in Digital Media Development (DMN).</p>
+        <p>My name is Youssef HMAMA, a graduate with a DUT in Computer Engineering and a Bachelor's degree in Digital Media Development (DMN), both from the Ecole Superieure de Technologie d'Oujda.</p>
         <p>Passionate about information technologies, I am always looking for new opportunities to deepen my knowledge and develop my skills, particularly in Web and Mobile development.</p>
         <p>My goal is to contribute to innovative projects and collaborate with talented professionals.</p>
         <div class="info-pairs">
           <div class="info-pair"><strong><i class="fas fa-map-marker-alt"></i></strong><span>Jerada / Oujda, Morocco</span></div>
           <div class="info-pair"><strong><i class="fas fa-envelope"></i></strong><span>youssefhmama1@gmail.com</span></div>
           <div class="info-pair"><strong><i class="fas fa-phone"></i></strong><span>06 90 43 85 43</span></div>
-          <div class="info-pair"><strong><i class="fas fa-graduation-cap"></i></strong><span>EST Oujda — DMN</span></div>
+          <div class="info-pair"><strong><i class="fas fa-graduation-cap"></i></strong><span>DUT + Bachelor — EST Oujda</span></div>
           <div class="info-pair"><strong><i class="fas fa-language"></i></strong><span>FR / EN / AR</span></div>
           <div class="info-pair"><strong><i class="fas fa-id-card"></i></strong><span>Driver's License (B)</span></div>
         </div>
@@ -158,7 +164,9 @@
         <div class="project-tags">
           <span class="tag">Angular</span><span class="tag">Spring Boot</span><span class="tag">SQL</span>
         </div>
-        <a href="https://github.com/mariamjilad99/Event-app" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
+        <div class="project-links">
+          <a href="https://github.com/mariamjilad99/Event-app" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
+        </div>
       </div>
 
       <div class="project-card reveal">
@@ -168,7 +176,12 @@
         <div class="project-tags">
           <span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">HTML/CSS</span>
         </div>
-        <a href="https://github.com/yousssef-hm/CV-Editor" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
+        <div class="project-links">
+          <a href="https://github.com/yousssef-hm/CV-Editor" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
+          <!-- Live Demo (décommentez et mettez votre lien) :
+          <a href="LIEN-DEMO-CV-EDITOR" target="_blank" rel="noopener" class="project-link project-link-demo">Live Demo ↗</a>
+          -->
+        </div>
       </div>
 
       <div class="project-card reveal">
@@ -178,17 +191,24 @@
         <div class="project-tags">
           <span class="tag">JavaScript</span><span class="tag">HTML</span><span class="tag">CSS</span>
         </div>
-        <a href="https://github.com/yousssef-hm/Calorie-Protein-Tracker" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
+        <div class="project-links">
+          <a href="https://github.com/yousssef-hm/Calorie-Protein-Tracker" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
+          <!-- Live Demo (décommentez et mettez votre lien) :
+          <a href="LIEN-DEMO-CALORIE-TRACKER" target="_blank" rel="noopener" class="project-link project-link-demo">Live Demo ↗</a>
+          -->
+        </div>
       </div>
 
       <div class="project-card reveal">
         <div class="project-icon"><i class="fas fa-university"></i></div>
-        <div class="project-title">DUT+ </div>
+        <div class="project-title">DUT+</div>
         <div class="project-desc">Platform helping students navigate their options after a DUT degree.</div>
         <div class="project-tags">
           <span class="tag">Angular</span><span class="tag">TypeScript</span>
         </div>
-        <a href="https://github.com/yousssef-hm/dutplus-frontend" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
+        <div class="project-links">
+          <a href="https://github.com/yousssef-hm/dutplus-frontend" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
+        </div>
       </div>
 
       <div class="project-card reveal">
@@ -198,8 +218,24 @@
         <div class="project-tags">
           <span class="tag">Docker</span><span class="tag">Nginx</span><span class="tag">Linux</span>
         </div>
-        <a href="https://github.com/yousssef-hm/projet-docker" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
+        <div class="project-links">
+          <a href="https://github.com/yousssef-hm/projet-docker" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
+        </div>
       </div>
+
+      <div class="project-card reveal">
+        <div class="project-icon"><i class="fa-solid fa-gears"></i></div>
+        <div class="project-title">Toubkal</div>
+        <div class="project-desc">Toubkal is an IT asset management platform developed with Angular and Spring Boot.</div>
+        <div class="project-tags">
+          <span class="tag">Angular</span><span class="tag">Spring Boot</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/siham-taghzout/toubkal-front" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
+        </div>
+      </div>
+
+      <!-- ⬇️ AJOUTEZ VOS NOUVEAUX PROJETS ICI (au-dessus de "More coming soon") -->
 
       <div class="project-card project-card-placeholder reveal">
         <div class="project-icon"><i class="fas fa-plus"></i></div>
@@ -228,7 +264,7 @@
 
       <div class="design-card reveal" data-category="uiux">
         <div class="design-img-wrap">
-          <img src="FigmaDesign.png" alt="Design 1" />
+          <img src="FigmaDesign.png" alt="C'ZAM Showroom — UI/UX design" />
           <div class="design-overlay">
             <span class="design-view"><i class="fas fa-eye"></i> View</span>
           </div>
@@ -241,7 +277,7 @@
 
       <div class="design-card reveal" data-category="graphisme">
         <div class="design-img-wrap">
-          <img src="IMEX-Logo.png" alt="Design 2" />
+          <img src="IMEX-Logo.png" alt="IMEX logo" />
           <div class="design-overlay">
             <span class="design-view"><i class="fas fa-eye"></i> View</span>
           </div>
@@ -254,7 +290,7 @@
 
       <div class="design-card reveal" data-category="graphisme">
         <div class="design-img-wrap">
-          <img src="C’ZAMShowroom-Logo.png" alt="Design 3" />
+          <img src="C’ZAMShowroom-Logo.png" alt="C'ZAM Showroom logo" />
           <div class="design-overlay">
             <span class="design-view"><i class="fas fa-eye"></i> View</span>
           </div>
@@ -267,7 +303,7 @@
 
       <div class="design-card reveal" data-category="graphisme">
         <div class="design-img-wrap">
-          <img src="gazilla-Logo.png" alt="Design 4" />
+          <img src="gazilla-Logo.png" alt="Gazilla logo" />
           <div class="design-overlay">
             <span class="design-view"><i class="fas fa-eye"></i> View</span>
           </div>
@@ -280,7 +316,7 @@
 
       <div class="design-card reveal" data-category="graphisme">
         <div class="design-img-wrap">
-          <img src="nya-Logo.png" alt="Design 5" />
+          <img src="nya-Logo.png" alt="Nya logo" />
           <div class="design-overlay">
             <span class="design-view"><i class="fas fa-eye"></i> View</span>
           </div>
@@ -293,7 +329,7 @@
 
       <div class="design-card reveal" data-category="social">
         <div class="design-img-wrap">
-          <img src="Stay-Tuned.png" alt="Design 6" />
+          <img src="Stay-Tuned.png" alt="Stay Tuned Instagram post" />
           <div class="design-overlay">
             <span class="design-view"><i class="fas fa-eye"></i> View</span>
           </div>
@@ -306,7 +342,7 @@
 
       <div class="design-card reveal" data-category="social">
         <div class="design-img-wrap">
-          <img src="Cooming-post.png" alt="Design 7" />
+          <img src="Cooming-post.png" alt="Coming soon Instagram post" />
           <div class="design-overlay">
             <span class="design-view"><i class="fas fa-eye"></i> View</span>
           </div>
@@ -319,7 +355,7 @@
 
       <div class="design-card reveal" data-category="social">
         <div class="design-img-wrap">
-          <img src="Promoo-post.png" alt="Design 8" />
+          <img src="Promoo-post.png" alt="Promo Instagram post" />
           <div class="design-overlay">
             <span class="design-view"><i class="fas fa-eye"></i> View</span>
           </div>
@@ -332,7 +368,7 @@
 
       <div class="design-card reveal" data-category="social">
         <div class="design-img-wrap">
-          <img src="coursera-Post.png" alt="Design 9" />
+          <img src="coursera-Post.png" alt="Coursera Instagram post" />
           <div class="design-overlay">
             <span class="design-view"><i class="fas fa-eye"></i> View</span>
           </div>
@@ -342,6 +378,8 @@
           <div class="design-tags"><span class="tag">Canva</span><span class="tag">Social</span></div>
         </div>
       </div>
+
+      <!-- ⬇️ AJOUTEZ VOS NOUVEAUX DESIGNS ICI -->
 
     </div>
   </section>
@@ -483,6 +521,29 @@
     <p>Designed &amp; Built by <span>Youssef HMAMA</span> — 2026</p>
     <p>youssefhmama1@gmail.com</p>
   </footer>
+
+  <!-- LIGHTBOX (affichage des designs en grand) -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">
+      <i class="fas fa-times"></i>
+    </button>
+
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous">
+      <i class="fas fa-chevron-left"></i>
+    </button>
+
+    <figure class="lightbox-content">
+      <img id="lightboxImg" src="" alt="" />
+      <figcaption class="lightbox-caption">
+        <span class="lightbox-title" id="lightboxTitle"></span>
+        <span class="lightbox-counter" id="lightboxCounter"></span>
+      </figcaption>
+    </figure>
+
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next">
+      <i class="fas fa-chevron-right"></i>
+    </button>
+  </div>
 
   <script src="script.js"></script>
 </body>
