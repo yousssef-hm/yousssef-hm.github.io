@@ -4,9 +4,18 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Youssef HMAMA — Fullstack developer and UI/UX designer based in Oujda, Morocco. Portfolio of projects and designs." />
+  <meta name="theme-color" content="#0a0a0a" />
   <title>Youssef HMAMA — Portfolio</title>
+
+  <!-- Aperçu lors du partage du lien (LinkedIn, WhatsApp, Facebook...) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Youssef HMAMA — Developer & UI/UX Designer" />
+  <meta property="og:description" content="Fullstack developer and UI/UX designer based in Oujda, Morocco. Projects, designs and experience." />
+  <meta property="og:url" content="https://yousssef-hm.github.io/" />
+  <meta property="og:image" content="https://yousssef-hm.github.io/img/photo-me.jpg" />
+
   <!-- Favicon -->
-  <link rel="icon" type="image/png" href="Portfo-Icon.png">
+  <link rel="icon" type="image/png" href="img/favicon.png">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,18 +40,27 @@
   <nav>
     <a href="#home" class="logo">Y<span>.</span>HMAMA</a>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
-      <i class="fas fa-bars"></i>
-    </button>
+    <div class="nav-right">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" data-i18n="nav.home">Home</a></li>
+        <li><a href="#about" data-i18n="nav.about">About</a></li>
+        <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+        <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+        <li><a href="#designs" data-i18n="nav.designs">Designs</a></li>
+        <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
 
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#home">Home</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#designs">Designs</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
+      <!-- Sélecteur de langue -->
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
   </nav>
 
   <!-- HERO -->
@@ -50,15 +68,15 @@
     <div class="hero-inner">
 
       <div class="hero-img-bg">
-        <img src="PhotoMe.jpg" class="hero-avatar" alt="Youssef HMAMA" />
+        <img src="img/photo-me.jpg" class="hero-avatar" alt="Youssef HMAMA" />
       </div>
 
       <div class="hero-text">
-        <h1 class="hero-name">Hi, I'm <span>Youssef</span><br>HMAMA</h1>
+        <h1 class="hero-name" data-i18n="hero.hi">Hi, I'm <span>Youssef</span><br>HMAMA</h1>
         <p class="hero-title">
-          I'm a <span class="typed-text" id="typed"></span><span class="cursor-blink"></span>
+          <span data-i18n="hero.iam">I'm a</span> <span class="typed-text" id="typed"></span><span class="cursor-blink"></span>
         </p>
-        <p class="hero-desc">
+        <p class="hero-desc" data-i18n="hero.desc">
           Graduate with a DUT in Computer Engineering and a Bachelor's degree in Digital Media Development, both from EST Oujda.
           Passionate about web &amp; mobile development, I'm looking to contribute to innovative projects and collaborate with talented professionals.
         </p>
@@ -76,14 +94,17 @@
           <a href="https://twitter.com/Yussuuf_hm" class="social-btn" target="_blank" rel="noopener" title="Twitter / X">
             <i class="fab fa-x-twitter"></i>
           </a>
+          <a href="https://wa.me/212690438543?text=Hello%20Youssef%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20get%20in%20touch." class="social-btn" target="_blank" rel="noopener" title="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+          </a>
           <a href="mailto:youssefhmama1@gmail.com" class="social-btn" title="Email">
             <i class="fas fa-envelope"></i>
           </a>
         </div>
 
         <div class="hero-btns">
-          <a href="#contact" class="btn-primary">Hire Me</a>
-          <a href="HMAMA-Youssef-CV.pdf" class="btn-outline" download>Download My CV</a>
+          <a href="#contact" class="btn-primary" data-i18n="hero.hire">Hire Me</a>
+          <a href="HMAMA-Youssef-CV.pdf" class="btn-outline" download data-i18n="hero.cv">Download My CV</a>
         </div>
       </div>
 
@@ -93,154 +114,158 @@
   <!-- ABOUT -->
   <section id="about">
     <div class="reveal">
-      <h2 class="section-title">Who I <span>Am</span></h2>
+      <h2 class="section-title" data-i18n="about.title">Who I <span>Am</span></h2>
       <div class="section-line"></div>
     </div>
 
-    <div class="about-grid">
-      <div class="about-text reveal">
-        <p>My name is Youssef HMAMA, a graduate with a DUT in Computer Engineering and a Bachelor's degree in Digital Media Development (DMN), both from the Ecole Superieure de Technologie d'Oujda.</p>
-        <p>Passionate about information technologies, I am always looking for new opportunities to deepen my knowledge and develop my skills, particularly in Web and Mobile development.</p>
-        <p>My goal is to contribute to innovative projects and collaborate with talented professionals.</p>
-        <div class="info-pairs">
-          <div class="info-pair"><strong><i class="fas fa-map-marker-alt"></i></strong><span>Jerada / Oujda, Morocco</span></div>
-          <div class="info-pair"><strong><i class="fas fa-envelope"></i></strong><span>youssefhmama1@gmail.com</span></div>
-          <div class="info-pair"><strong><i class="fas fa-phone"></i></strong><span>06 90 43 85 43</span></div>
-          <div class="info-pair"><strong><i class="fas fa-graduation-cap"></i></strong><span>DUT + Bachelor — EST Oujda</span></div>
-          <div class="info-pair"><strong><i class="fas fa-language"></i></strong><span>FR / EN / AR</span></div>
-          <div class="info-pair"><strong><i class="fas fa-id-card"></i></strong><span>Driver's License (B)</span></div>
-        </div>
+    <div class="about-layout reveal">
+      <p class="about-lead" data-i18n="about.lead">My name is Youssef HMAMA, a graduate with a DUT in Computer Engineering and a Bachelor's degree in Digital Media Development (DMN), both from the École Supérieure de Technologie d'Oujda.</p>
+
+      <div class="about-text">
+        <p data-i18n="about.p1">Passionate about information technologies, I am always looking for new opportunities to deepen my knowledge and develop my skills, particularly in Web and Mobile development.</p>
+        <p data-i18n="about.p2">My goal is to contribute to innovative projects and collaborate with talented professionals.</p>
+      </div>
+    </div>
+
+    <dl class="about-facts reveal">
+      <div class="about-fact"><dt data-i18n="about.f.location">Location</dt><dd data-i18n="about.v.location">Jerada / Oujda, Morocco</dd></div>
+      <div class="about-fact"><dt data-i18n="about.f.education">Education</dt><dd data-i18n="about.v.education">DUT + Bachelor — EST Oujda</dd></div>
+      <div class="about-fact"><dt data-i18n="about.f.languages">Languages</dt><dd data-i18n="about.v.languages">FR / EN / AR</dd></div>
+      <div class="about-fact"><dt data-i18n="about.f.driving">Driving</dt><dd data-i18n="about.v.driving">Licence B</dd></div>
+    </dl>
+  </section>
+
+  <!-- SKILLS (carrousels + ligne à gauche, générés par script.js — voir SKILL_GROUPS) -->
+  <section id="skills">
+    <div class="reveal">
+      <h2 class="section-title" data-i18n="skills.title">My <span>Skills</span></h2>
+      <div class="section-line"></div>
+    </div>
+
+    <div class="skills-wrap" id="skillsWrap">
+      <!-- Ligne ondulante de progression -->
+      <div class="skill-rail" id="skillRail" aria-hidden="true">
+        <svg id="railSvg" xmlns="http://www.w3.org/2000/svg">
+          <path id="railBase" class="rail-base"></path>
+          <path id="railProgress" class="rail-progress"></path>
+          <g id="railNodes"></g>
+          <circle id="railDot" class="rail-dot" r="3.5" cx="0" cy="0"></circle>
+        </svg>
       </div>
 
-      <div class="skills-grid reveal">
-        <div class="skill-item">
-          <div class="skill-header"><span>HTML / CSS</span></div>
-          <div class="skill-bar"><div class="skill-fill" data-w="90"></div></div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-header"><span>JavaScript</span></div>
-          <div class="skill-bar"><div class="skill-fill" data-w="75"></div></div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-header"><span>React.js</span></div>
-          <div class="skill-bar"><div class="skill-fill" data-w="70"></div></div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-header"><span>Angular</span></div>
-          <div class="skill-bar"><div class="skill-fill" data-w="65"></div></div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-header"><span>Java / Spring Boot</span></div>
-          <div class="skill-bar"><div class="skill-fill" data-w="70"></div></div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-header"><span>Docker / Linux</span></div>
-          <div class="skill-bar"><div class="skill-fill" data-w="65"></div></div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-header"><span>SQL / PL-SQL</span></div>
-          <div class="skill-bar"><div class="skill-fill" data-w="72"></div></div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-header"><span>UI/UX Design</span></div>
-          <div class="skill-bar"><div class="skill-fill" data-w="80"></div></div>
-        </div>
-      </div>
+      <div class="skills-list" id="skillsList"></div>
     </div>
   </section>
 
   <!-- PROJECTS -->
+  <!-- Chaque carte a un data-project qui correspond à une entrée de PROJECTS dans script.js.
+       Le contenu détaillé (défis, captures, demo...) se remplit dans script.js (version FR : PROJECT_TRANSLATIONS). -->
   <section id="projects">
     <div class="reveal">
-      <h2 class="section-title">My <span>Work</span></h2>
+      <h2 class="section-title" data-i18n="projects.title">My <span>Work</span></h2>
       <div class="section-line"></div>
     </div>
 
     <div class="projects-grid">
-      <div class="project-card reveal">
+      <div class="project-card reveal" data-project="event-app">
         <div class="project-icon"><i class="fas fa-calendar-alt"></i></div>
         <div class="project-title">Event App</div>
-        <div class="project-desc">Fullstack event management application with an Angular frontend and a robust Spring Boot backend.</div>
+        <div class="project-desc" data-i18n="projects.d.event">Fullstack event management application with an Angular frontend and a Spring Boot backend.</div>
         <div class="project-tags">
           <span class="tag">Angular</span><span class="tag">Spring Boot</span><span class="tag">SQL</span>
         </div>
         <div class="project-links">
-          <a href="https://github.com/mariamjilad99/Event-app" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
+          <button type="button" class="project-more"><span data-i18n="projects.case">Case study</span> <i class="fas fa-arrow-right"></i></button>
+          <a href="https://github.com/mariamjilad99/Event-app" target="_blank" rel="noopener" class="project-link" data-i18n="projects.github">View on GitHub →</a>
         </div>
       </div>
 
-      <div class="project-card reveal">
+      <div class="project-card reveal" data-project="cv-editor">
         <div class="project-icon"><i class="fas fa-file-alt"></i></div>
         <div class="project-title">CV Editor</div>
-        <div class="project-desc">React web application for creating and editing CVs in an interactive and intuitive way.</div>
+        <div class="project-desc" data-i18n="projects.d.cv">React web application for creating and editing CVs in an interactive and intuitive way.</div>
         <div class="project-tags">
           <span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">HTML/CSS</span>
         </div>
         <div class="project-links">
-          <a href="https://github.com/yousssef-hm/CV-Editor" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
-          <!-- Live Demo (décommentez et mettez votre lien) :
-          <a href="LIEN-DEMO-CV-EDITOR" target="_blank" rel="noopener" class="project-link project-link-demo">Live Demo ↗</a>
-          -->
+          <button type="button" class="project-more"><span data-i18n="projects.case">Case study</span> <i class="fas fa-arrow-right"></i></button>
+          <a href="https://github.com/yousssef-hm/CV-Editor" target="_blank" rel="noopener" class="project-link" data-i18n="projects.github">View on GitHub →</a>
         </div>
       </div>
 
-      <div class="project-card reveal">
+      <div class="project-card reveal" data-project="calorie-tracker">
         <div class="project-icon"><i class="fas fa-heartbeat"></i></div>
         <div class="project-title">Calorie &amp; Protein Tracker</div>
-        <div class="project-desc">Nutritional tracking application to calculate and monitor daily calorie and protein intake.</div>
+        <div class="project-desc" data-i18n="projects.d.calorie">React app that calculates daily calorie and protein needs from your profile and goal.</div>
         <div class="project-tags">
-          <span class="tag">JavaScript</span><span class="tag">HTML</span><span class="tag">CSS</span>
+          <span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">CSS</span>
         </div>
         <div class="project-links">
-          <a href="https://github.com/yousssef-hm/Calorie-Protein-Tracker" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
-          <!-- Live Demo (décommentez et mettez votre lien) :
-          <a href="LIEN-DEMO-CALORIE-TRACKER" target="_blank" rel="noopener" class="project-link project-link-demo">Live Demo ↗</a>
-          -->
+          <button type="button" class="project-more"><span data-i18n="projects.case">Case study</span> <i class="fas fa-arrow-right"></i></button>
+          <a href="https://github.com/yousssef-hm/Calorie-Protein-Tracker" target="_blank" rel="noopener" class="project-link" data-i18n="projects.github">View on GitHub →</a>
         </div>
       </div>
 
-      <div class="project-card reveal">
+      <div class="project-card reveal" data-project="dut-plus">
         <div class="project-icon"><i class="fas fa-university"></i></div>
         <div class="project-title">DUT+</div>
-        <div class="project-desc">Platform helping students navigate their options after a DUT degree.</div>
+        <div class="project-desc" data-i18n="projects.d.dut">Platform helping students navigate their options after a DUT degree.</div>
         <div class="project-tags">
-          <span class="tag">Angular</span><span class="tag">TypeScript</span>
+          <span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">JavaScript</span><span class="tag">WebSockets</span>
         </div>
         <div class="project-links">
-          <a href="https://github.com/yousssef-hm/dutplus-frontend" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
+          <button type="button" class="project-more"><span data-i18n="projects.case">Case study</span> <i class="fas fa-arrow-right"></i></button>
+          <a href="https://github.com/yousssef-hm/dutplus-frontend" target="_blank" rel="noopener" class="project-link" data-i18n="projects.github">View on GitHub →</a>
         </div>
       </div>
 
-      <div class="project-card reveal">
+      <div class="project-card reveal" data-project="docker-project">
         <div class="project-icon"><i class="fab fa-docker"></i></div>
         <div class="project-title">Docker Project</div>
-        <div class="project-desc">Application containerization with Docker and Nginx configured as a reverse proxy.</div>
+        <div class="project-desc" data-i18n="projects.d.docker">Application containerization with Docker and Nginx configured as a reverse proxy.</div>
         <div class="project-tags">
           <span class="tag">Docker</span><span class="tag">Nginx</span><span class="tag">Linux</span>
         </div>
         <div class="project-links">
-          <a href="https://github.com/yousssef-hm/projet-docker" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
+          <button type="button" class="project-more"><span data-i18n="projects.case">Case study</span> <i class="fas fa-arrow-right"></i></button>
+          <a href="https://github.com/yousssef-hm/projet-docker" target="_blank" rel="noopener" class="project-link" data-i18n="projects.github">View on GitHub →</a>
         </div>
       </div>
 
-      <div class="project-card reveal">
+      <div class="project-card reveal" data-project="toubkal">
         <div class="project-icon"><i class="fa-solid fa-gears"></i></div>
         <div class="project-title">Toubkal</div>
-        <div class="project-desc">Toubkal is an IT asset management platform developed with Angular and Spring Boot.</div>
+        <div class="project-desc" data-i18n="projects.d.toubkal">IT asset management platform developed with Angular and Spring Boot.</div>
         <div class="project-tags">
-          <span class="tag">Angular</span><span class="tag">Spring Boot</span>
+          <span class="tag">Angular</span><span class="tag">Spring Boot</span><span class="tag">PostgreSQL</span>
         </div>
         <div class="project-links">
-          <a href="https://github.com/siham-taghzout/toubkal-front" target="_blank" rel="noopener" class="project-link">View on GitHub →</a>
+          <button type="button" class="project-more"><span data-i18n="projects.case">Case study</span> <i class="fas fa-arrow-right"></i></button>
+          <a href="https://github.com/siham-taghzout/toubkal-front" target="_blank" rel="noopener" class="project-link" data-i18n="projects.github">View on GitHub →</a>
         </div>
       </div>
 
-      <!-- ⬇️ AJOUTEZ VOS NOUVEAUX PROJETS ICI (au-dessus de "More coming soon") -->
+      <div class="project-card reveal" data-project="support-requests">
+        <div class="project-icon"><i class="fas fa-ticket"></i></div>
+        <div class="project-title">Support Requests Management</div>
+        <div class="project-desc" data-i18n="projects.d.support">Internal platform to submit, track and process support tickets.</div>
+        <div class="project-tags">
+          <span class="tag">React</span><span class="tag">Spring Boot</span><span class="tag">MySQL</span>
+        </div>
+        <div class="project-links">
+          <button type="button" class="project-more"><span data-i18n="projects.case">Case study</span> <i class="fas fa-arrow-right"></i></button>
+          <span class="project-link-muted"><i class="fas fa-lock"></i> <span data-i18n="projects.private">Private repo</span></span>
+        </div>
+      </div>
+
+      <!-- ⬇️ AJOUTEZ VOS NOUVEAUX PROJETS ICI (au-dessus de "More coming soon")
+           1) copiez une carte ci-dessus et changez data-project, le texte et le lien GitHub
+           2) ajoutez l'entrée correspondante dans PROJECTS (script.js) -->
 
       <div class="project-card project-card-placeholder reveal">
         <div class="project-icon"><i class="fas fa-plus"></i></div>
-        <div class="project-title">More coming soon</div>
-        <div class="project-desc">Projects currently in development...</div>
+        <div class="project-title" data-i18n="projects.soon.title">More coming soon</div>
+        <div class="project-desc" data-i18n="projects.soon.desc">Projects currently in development...</div>
       </div>
     </div>
   </section>
@@ -248,25 +273,25 @@
   <!-- DESIGNS -->
   <section id="designs">
     <div class="reveal">
-      <h2 class="section-title">My <span>Designs</span></h2>
+      <h2 class="section-title" data-i18n="designs.title">My <span>Designs</span></h2>
       <div class="section-line"></div>
-      <p class="section-desc">Some designs created with Figma, Photoshop &amp; Canva ...</p>
+      <p class="section-desc" data-i18n="designs.desc">Some designs created with Figma, Photoshop &amp; Canva ...</p>
     </div>
 
     <div class="design-filters reveal">
-      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn active" data-filter="all" data-i18n="designs.f.all">All</button>
       <button class="filter-btn" data-filter="uiux">UI/UX</button>
-      <button class="filter-btn" data-filter="graphisme">Graphics</button>
-      <button class="filter-btn" data-filter="social">Social Media</button>
+      <button class="filter-btn" data-filter="graphisme" data-i18n="designs.f.graphics">Graphics</button>
+      <button class="filter-btn" data-filter="social" data-i18n="designs.f.social">Social Media</button>
     </div>
 
     <div class="designs-grid">
 
       <div class="design-card reveal" data-category="uiux">
         <div class="design-img-wrap">
-          <img src="FigmaDesign.png" alt="C'ZAM Showroom — UI/UX design" />
+          <img src="img/designs/czam-ui-ux.png" alt="C'ZAM Showroom — UI/UX design" loading="lazy" />
           <div class="design-overlay">
-            <span class="design-view"><i class="fas fa-eye"></i> View</span>
+            <span class="design-view" data-i18n="designs.view"><i class="fas fa-eye"></i> View</span>
           </div>
         </div>
         <div class="design-info">
@@ -277,109 +302,109 @@
 
       <div class="design-card reveal" data-category="graphisme">
         <div class="design-img-wrap">
-          <img src="IMEX-Logo.png" alt="IMEX logo" />
+          <img src="img/designs/imex-logo.png" alt="IMEX logo" loading="lazy" />
           <div class="design-overlay">
-            <span class="design-view"><i class="fas fa-eye"></i> View</span>
+            <span class="design-view" data-i18n="designs.view"><i class="fas fa-eye"></i> View</span>
           </div>
         </div>
         <div class="design-info">
-          <div class="design-title">Logo</div>
+          <div class="design-title">IMEX Logo</div>
           <div class="design-tags"><span class="tag">Photoshop</span><span class="tag">Logo</span></div>
         </div>
       </div>
 
       <div class="design-card reveal" data-category="graphisme">
         <div class="design-img-wrap">
-          <img src="C’ZAMShowroom-Logo.png" alt="C'ZAM Showroom logo" />
+          <img src="img/designs/czam-logo.png" alt="C'ZAM Showroom logo" loading="lazy" />
           <div class="design-overlay">
-            <span class="design-view"><i class="fas fa-eye"></i> View</span>
+            <span class="design-view" data-i18n="designs.view"><i class="fas fa-eye"></i> View</span>
           </div>
         </div>
         <div class="design-info">
-          <div class="design-title">Logo</div>
+          <div class="design-title">C'ZAM Showroom Logo</div>
           <div class="design-tags"><span class="tag">Photoshop</span><span class="tag">Logo</span></div>
         </div>
       </div>
 
       <div class="design-card reveal" data-category="graphisme">
         <div class="design-img-wrap">
-          <img src="gazilla-Logo.png" alt="Gazilla logo" />
+          <img src="img/designs/gazilla-logo.png" alt="Gazilla logo" loading="lazy" />
           <div class="design-overlay">
-            <span class="design-view"><i class="fas fa-eye"></i> View</span>
+            <span class="design-view" data-i18n="designs.view"><i class="fas fa-eye"></i> View</span>
           </div>
         </div>
         <div class="design-info">
-          <div class="design-title">Logo</div>
+          <div class="design-title">Gazilla Logo</div>
           <div class="design-tags"><span class="tag">Photoshop</span><span class="tag">Logo</span></div>
         </div>
       </div>
 
       <div class="design-card reveal" data-category="graphisme">
         <div class="design-img-wrap">
-          <img src="nya-Logo.png" alt="Nya logo" />
+          <img src="img/designs/nya-logo.png" alt="Nya logo" loading="lazy" />
           <div class="design-overlay">
-            <span class="design-view"><i class="fas fa-eye"></i> View</span>
+            <span class="design-view" data-i18n="designs.view"><i class="fas fa-eye"></i> View</span>
           </div>
         </div>
         <div class="design-info">
-          <div class="design-title">Logo</div>
+          <div class="design-title">Nya Logo</div>
           <div class="design-tags"><span class="tag">Photoshop</span><span class="tag">Logo</span></div>
         </div>
       </div>
 
       <div class="design-card reveal" data-category="social">
         <div class="design-img-wrap">
-          <img src="Stay-Tuned.png" alt="Stay Tuned Instagram post" />
+          <img src="img/designs/post-stay-tuned.png" alt="Stay Tuned Instagram post" loading="lazy" />
           <div class="design-overlay">
-            <span class="design-view"><i class="fas fa-eye"></i> View</span>
+            <span class="design-view" data-i18n="designs.view"><i class="fas fa-eye"></i> View</span>
           </div>
         </div>
         <div class="design-info">
-          <div class="design-title">Instagram Post</div>
+          <div class="design-title">Stay Tuned Post</div>
           <div class="design-tags"><span class="tag">Canva</span><span class="tag">Social</span></div>
         </div>
       </div>
 
       <div class="design-card reveal" data-category="social">
         <div class="design-img-wrap">
-          <img src="Cooming-post.png" alt="Coming soon Instagram post" />
+          <img src="img/designs/post-coming-soon.png" alt="Coming soon Instagram post" loading="lazy" />
           <div class="design-overlay">
-            <span class="design-view"><i class="fas fa-eye"></i> View</span>
+            <span class="design-view" data-i18n="designs.view"><i class="fas fa-eye"></i> View</span>
           </div>
         </div>
         <div class="design-info">
-          <div class="design-title">Instagram Post</div>
+          <div class="design-title">Coming Soon Post</div>
           <div class="design-tags"><span class="tag">Canva</span><span class="tag">Social</span></div>
         </div>
       </div>
 
       <div class="design-card reveal" data-category="social">
         <div class="design-img-wrap">
-          <img src="Promoo-post.png" alt="Promo Instagram post" />
+          <img src="img/designs/post-promo.png" alt="Promo Instagram post" loading="lazy" />
           <div class="design-overlay">
-            <span class="design-view"><i class="fas fa-eye"></i> View</span>
+            <span class="design-view" data-i18n="designs.view"><i class="fas fa-eye"></i> View</span>
           </div>
         </div>
         <div class="design-info">
-          <div class="design-title">Instagram Post</div>
+          <div class="design-title">Promo Post</div>
           <div class="design-tags"><span class="tag">Canva</span><span class="tag">Social</span></div>
         </div>
       </div>
 
       <div class="design-card reveal" data-category="social">
         <div class="design-img-wrap">
-          <img src="coursera-Post.png" alt="Coursera Instagram post" />
+          <img src="img/designs/post-coursera.png" alt="Coursera Instagram post" loading="lazy" />
           <div class="design-overlay">
-            <span class="design-view"><i class="fas fa-eye"></i> View</span>
+            <span class="design-view" data-i18n="designs.view"><i class="fas fa-eye"></i> View</span>
           </div>
         </div>
         <div class="design-info">
-          <div class="design-title">Instagram Post</div>
+          <div class="design-title">Coursera Post</div>
           <div class="design-tags"><span class="tag">Canva</span><span class="tag">Social</span></div>
         </div>
       </div>
 
-      <!-- ⬇️ AJOUTEZ VOS NOUVEAUX DESIGNS ICI -->
+      <!-- ⬇️ AJOUTEZ VOS NOUVEAUX DESIGNS ICI (images dans img/designs/) -->
 
     </div>
   </section>
@@ -387,51 +412,53 @@
   <!-- EXPERIENCE + EDUCATION -->
   <section id="experience">
     <div class="reveal">
-      <h2 class="section-title">My <span>Journey</span></h2>
+      <h2 class="section-title" data-i18n="exp.title">My <span>Journey</span></h2>
       <div class="section-line"></div>
     </div>
 
     <div class="timeline">
       <div class="timeline-item">
         <div class="timeline-dot"></div>
-        <div class="timeline-date">Apr 2025 — Present</div>
-        <div class="timeline-title">Freelance Graphic Designer</div>
-        <div class="timeline-company">Freelance — Oujda, Morocco</div>
+        <div class="timeline-date" data-i18n="exp.1.date">Apr 2025 — Present</div>
+        <div class="timeline-title" data-i18n="exp.1.title">Freelance Graphic Designer</div>
+        <div class="timeline-company" data-i18n="exp.1.company">Freelance — Oujda, Morocco</div>
         <ul class="timeline-desc">
-          <li>Visual creation and digital communication</li>
-          <li>Content design for social media and marketing materials</li>
+          <li data-i18n="exp.1.li1">Visual creation and digital communication</li>
+          <li data-i18n="exp.1.li2">Content design for social media and marketing materials</li>
         </ul>
       </div>
       <div class="timeline-item">
         <div class="timeline-dot"></div>
-        <div class="timeline-date">Apr 2025 — Jun 2025</div>
-        <div class="timeline-title">Final Year Internship — Ticket Management Platform</div>
-        <div class="timeline-company">NOVELIS — Oujda, Morocco</div>
+        <div class="timeline-date" data-i18n="exp.2.date">Apr 2025 — Jun 2025</div>
+        <div class="timeline-title" data-i18n="exp.2.title">Final Year Internship — Ticket Management Platform</div>
+        <div class="timeline-company" data-i18n="exp.novelis">NOVELIS — Oujda, Morocco</div>
         <ul class="timeline-desc">
-          <li>Development of a complete ticket management platform</li>
-          <li>Customer support request tracking</li>
+          <li data-i18n="exp.2.li1">Two weeks of self-training on React.js and Spring Boot</li>
+          <li data-i18n="exp.2.li2">Development of a fullstack platform to submit, track and process support tickets</li>
+          <li data-i18n="exp.2.li3">Trello board and one Git branch per ticket, merged through pull requests</li>
         </ul>
       </div>
       <div class="timeline-item">
         <div class="timeline-dot"></div>
-        <div class="timeline-date">Feb 2025 — Apr 2025</div>
-        <div class="timeline-title">Final Year Project (PFE) — DUT+</div>
-        <div class="timeline-company">EST Oujda</div>
+        <div class="timeline-date" data-i18n="exp.3.date">Feb 2025 — Apr 2025</div>
+        <div class="timeline-title" data-i18n="exp.3.title">Final Year Project (PFE) — DUT+</div>
+        <div class="timeline-company" data-i18n="exp.3.company">EST Oujda</div>
         <ul class="timeline-desc">
-          <li>Development of DUT+, a post-DUT guidance platform</li>
-          <li>Team collaboration with 3 developers</li>
-          <li>Frontend HTML/CSS/JS + Backend PHP + MySQL</li>
+          <li data-i18n="exp.3.li1">Development of DUT+, a post-DUT guidance platform</li>
+          <li data-i18n="exp.3.li2">Team collaboration with 3 developers</li>
+          <li data-i18n="exp.3.li3">Frontend HTML/CSS/JS + Backend PHP + MySQL, real-time chat with WebSockets</li>
         </ul>
       </div>
       <div class="timeline-item">
         <div class="timeline-dot"></div>
-        <div class="timeline-date">Jul 2024 — Aug 2024</div>
-        <div class="timeline-title">Initiation Internship — Fullstack Deployment</div>
-        <div class="timeline-company">NOVELIS — Oujda, Morocco</div>
+        <div class="timeline-date" data-i18n="exp.4.date">Jul 2024</div>
+        <div class="timeline-title" data-i18n="exp.4.title">Initiation Internship — Fullstack Deployment</div>
+        <div class="timeline-company" data-i18n="exp.novelis">NOVELIS — Oujda, Morocco</div>
         <ul class="timeline-desc">
-          <li>Deploying a fullstack application from GitHub</li>
-          <li>Using Docker for container management</li>
-          <li>Configuring Nginx as a reverse proxy</li>
+          <li data-i18n="exp.4.li1">Self-training on React.js: built a calorie &amp; protein calculator</li>
+          <li data-i18n="exp.4.li2">Deploying a fullstack application from GitHub</li>
+          <li data-i18n="exp.4.li3">Using Docker and Docker Compose for container management</li>
+          <li data-i18n="exp.4.li4">Configuring Nginx as a reverse proxy and writing PowerShell deployment scripts</li>
         </ul>
       </div>
     </div>
@@ -439,29 +466,29 @@
     <!-- Education -->
     <div class="edu-gap">
       <div class="reveal">
-        <h2 class="section-title">My <span>Education</span></h2>
+        <h2 class="section-title" data-i18n="edu.title">My <span>Education</span></h2>
         <div class="section-line"></div>
       </div>
       <div class="edu-grid">
         <div class="edu-card reveal">
           <div class="edu-year">2025 — 2026</div>
-          <div class="edu-degree">Bachelor — Digital Media Development</div>
-          <div class="edu-school">Ecole Superieure de Technologie (EST), Oujda</div>
+          <div class="edu-degree" data-i18n="edu.1.degree">Bachelor — Digital Media Development</div>
+          <div class="edu-school" data-i18n="edu.school.est">École Supérieure de Technologie (EST), Oujda</div>
         </div>
         <div class="edu-card reveal">
           <div class="edu-year">2023 — 2025</div>
-          <div class="edu-degree">DUT — Computer Engineering (DAI)</div>
-          <div class="edu-school">Ecole Superieure de Technologie (EST), Oujda</div>
+          <div class="edu-degree" data-i18n="edu.2.degree">DUT — Computer Engineering (DAI)</div>
+          <div class="edu-school" data-i18n="edu.school.est">École Supérieure de Technologie (EST), Oujda</div>
         </div>
         <div class="edu-card reveal">
           <div class="edu-year">2022 — 2023</div>
-          <div class="edu-degree">1st Year — Economics</div>
-          <div class="edu-school">Faculty of Law, Economics and Social Sciences, Oujda</div>
+          <div class="edu-degree" data-i18n="edu.3.degree">1st Year — Economics</div>
+          <div class="edu-school" data-i18n="edu.3.school">Faculty of Law, Economics and Social Sciences, Oujda</div>
         </div>
         <div class="edu-card reveal">
           <div class="edu-year">2021 — 2022</div>
-          <div class="edu-degree">High School Diploma — Physical Sciences</div>
-          <div class="edu-school">Lycee Jaber Ibn Hayan, Jerada — Grade: Good</div>
+          <div class="edu-degree" data-i18n="edu.4.degree">High School Diploma — Physical Sciences</div>
+          <div class="edu-school" data-i18n="edu.4.school">Lycée Jaber Ibn Hayan, Jerada — Grade: Good</div>
         </div>
       </div>
     </div>
@@ -470,13 +497,13 @@
   <!-- CONTACT -->
   <section id="contact">
     <div class="reveal">
-      <h2 class="section-title">Get In <span>Touch</span></h2>
+      <h2 class="section-title" data-i18n="contact.title">Get In <span>Touch</span></h2>
       <div class="section-line"></div>
     </div>
 
     <div class="contact-wrap">
       <div class="contact-info reveal">
-        <p>Have a project in mind, a professional opportunity, or simply want to connect? Feel free to reach out — I'll get back to you as soon as possible.</p>
+        <p data-i18n="contact.p">Have a project in mind, a professional opportunity, or simply want to connect? Feel free to reach out — I'll get back to you as soon as possible.</p>
         <div class="contact-items">
           <a href="mailto:youssefhmama1@gmail.com" class="contact-item">
             <i class="fas fa-envelope"></i> youssefhmama1@gmail.com
@@ -485,7 +512,7 @@
             <i class="fas fa-phone"></i> 06 90 43 85 43
           </a>
           <span class="contact-item">
-            <i class="fas fa-map-marker-alt"></i> Jerada / Oujda, Morocco
+            <i class="fas fa-map-marker-alt"></i> <span data-i18n="about.v.location">Jerada / Oujda, Morocco</span>
           </span>
           <a href="https://www.linkedin.com/in/hmama-youssef" target="_blank" rel="noopener" class="contact-item">
             <i class="fab fa-linkedin-in"></i> Hmama Youssef
@@ -498,18 +525,18 @@
 
       <form class="contact-form reveal" action="https://formspree.io/f/mnjbryyw" method="POST">
         <div class="form-group">
-          <label>Your Name</label>
-          <input type="text" name="nom" placeholder="e.g. Youssef Hmama" required />
+          <label data-i18n="contact.l.name">Your Name</label>
+          <input type="text" name="nom" placeholder="e.g. Youssef Hmama" data-i18n-placeholder="contact.ph.name" required />
         </div>
         <div class="form-group">
-          <label>Email</label>
-          <input type="email" name="email" placeholder="e.g. contact@example.com" required />
+          <label data-i18n="contact.l.email">Email</label>
+          <input type="email" name="email" placeholder="e.g. contact@example.com" data-i18n-placeholder="contact.ph.email" required />
         </div>
         <div class="form-group">
-          <label>Message</label>
-          <textarea name="message" placeholder="Describe your project or opportunity..." required></textarea>
+          <label data-i18n="contact.l.message">Message</label>
+          <textarea name="message" placeholder="Describe your project or opportunity..." data-i18n-placeholder="contact.ph.message" required></textarea>
         </div>
-        <button type="submit" class="btn-primary btn-submit" style="cursor:pointer;border:none;width:100%;font-size:1rem;">
+        <button type="submit" class="btn-primary btn-submit" style="cursor:pointer;border:none;width:100%;font-size:1rem;" data-i18n="contact.send">
           Send Message →
         </button>
       </form>
@@ -518,9 +545,14 @@
 
   <!-- FOOTER -->
   <footer>
-    <p>Designed &amp; Built by <span>Youssef HMAMA</span> — 2026</p>
+    <p data-i18n="footer.built">Designed &amp; Built by <span>Youssef HMAMA</span> — 2026</p>
     <p>youssefhmama1@gmail.com</p>
   </footer>
+
+  <!-- PETITE ICÔNE WHATSAPP (flottante, discrète) -->
+  <a class="wa-mini" href="https://wa.me/212690438543?text=Hello%20Youssef%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20get%20in%20touch." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
 
   <!-- LIGHTBOX (affichage des designs en grand) -->
   <div class="lightbox" id="lightbox" aria-hidden="true">
@@ -545,6 +577,26 @@
     </button>
   </div>
 
+  <!-- FENÊTRE DÉTAIL PROJET (étude de cas) — remplie par script.js -->
+  <div class="pmodal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="pmTitle" aria-hidden="true">
+    <div class="pmodal-box">
+      <button type="button" class="pmodal-close" id="pmClose" aria-label="Close project details">
+        <i class="fas fa-times"></i>
+      </button>
+      <div class="pmodal-scroll" id="pmScroll">
+        <div class="pm-gallery" id="pmGallery"></div>
+        <div class="pm-body">
+          <div class="pm-meta" id="pmMeta"></div>
+          <h3 class="pm-title" id="pmTitle"></h3>
+          <div id="pmSections"></div>
+          <div class="pm-links" id="pmLinks"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts : les traductions d'abord, puis le script principal -->
+  <script src="lang/translations.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
